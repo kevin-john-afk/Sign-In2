@@ -1,0 +1,84 @@
+body{
+    background-image:url(ok.jpg);
+   
+    height:580px;
+    background-size: contain;
+    background-repeat: no-repeat;
+
+}
+p{
+    position: fixed;
+    left: 450px;
+    top:20px;
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.A {
+  display: flex;
+  justify-content: center;     
+  align-items: center;          
+  background-color: rgba(0, 0, 0, 0.5);
+  width: 330px;
+  height: 100px;                
+  padding: 20px;
+  gap: 10px;        
+}
+h1 {
+  color: aliceblue;
+  font-size: 70px;
+  font-family: 'nores';
+}
+
+img {
+  width: 100px;
+  height: 100px;
+            
+}
+.log h2{
+    margin-left: 10px;
+}
+.log{
+ position: fixed;
+ left: 400px;
+ top:170px;
+box-shadow: 2px 2px 5px #888;
+width: 900px;
+padding-left:20px;
+padding-bottom: 10px;
+}
+form{
+    padding: 10px;
+}
+input{
+    width: 200px;
+    padding: 7px;
+}
+h3{
+  position: fixed;
+  left: 450px;
+  top: 410px;  width: 200px;
+  padding: 10px;
+  background-color: #0b9e15;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  text-align: center;
+}
+h4{
+    position: fixed;
+  left: 450px;
+  top: 457px;  width: 200px;
+  font-family:'Times New Roman', Times, serif;
+  color: black;  
+   width: auto;
+}
+h4 a {
+    text-decoration: none;
+    margin-left: 5px;
+}
+
+h3:hover{
+    background-color: #04640a;
+}
+
